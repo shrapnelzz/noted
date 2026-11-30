@@ -1,0 +1,447 @@
+
+Nov 29, 2026 · @Shreyas Nambiar
+
+## Overview
+
+Each city is a folklore case where the player must decide what the entity really is before deciding what to do with it. Some are wronged dead who need release. Some are predators that wear a victim's story as bait. Some are neither, and a few verdicts the player felt sure of are overturned chapters later.
+
+That uncertainty drives the central tension. The player hunts the entity that massacred their clan, wanting to curse and destroy it. The cities refuse to teach a single rule: mercy saves one spirit and feeds the next, and force is cruel in one city and right in another. By the finale the player can't be sure whether the faceless woman is a victim, a monster, or both. They also can't be sure what they themselves did on the night of the massacre.
+
+**Working title:** _Onryō Path_ (placeholder). Alternatives: _Harai_ (purification), _Hyaku Monogatari_ (the hundred tales), _The Last of the Kagami Clan_.
+
+**Design pillars**
+
+- **Folklore as case file.** Each city adapts one real legend. Its traditional details become clues, and its traditional ending becomes one of the endings.
+- **Judgement, not formula.** There is no universal right answer. The player must read each entity's true nature, and the tool that saved one city can doom the next.
+- **Verdicts age.** Later chapters reveal facts that reframe earlier cases. A purification that felt righteous may turn out to have freed a murderer; a destruction that felt cruel may have been the only safe choice.
+- **The grudge mirror.** The protagonist's hatred is tracked. Several cities reflect their revenge back at them, and the game never says outright whether that hatred is wrong.
+- **Backstory as mystery.** There is no prologue. The massacre is pieced together from memory fragments, testimony and evidence as the journey goes on, and the protagonist's own memory is not reliable.
+- **Quiet dread over jump scares.** Edo-era kaidan horror is slow, sad and atmospheric. Fear comes from implication, sound and the wrongness of familiar things.
+
+**Protagonist (proposed).** The last of the Kagami clan, a hereditary line of _onmyōji_-trained exorcists. The game opens with them already on the road, a year after the clan's compound burned, carrying the clan's last intact bronze mirror. They believe they were away on pilgrimage that night and know only what the survivors' rumours say. The full story, including what they were really doing that night, surfaces piece by piece.
+
+## Historical setting: early Edo Japan
+
+Setting the game around 1603–1650 gives a country newly at peace but full of the dead. The Battle of Sekigahara (1600) and the Siege of Osaka (1614–15) left masterless samurai, unburied soldiers and families with debts of blood. That is ideal soil for grudges.
+
+**Useful period facts**
+
+- **The Tokugawa shogunate** rules from Edo (Tokyo). Travel runs on the **Five Routes** (_Gokaidō_), especially the Tōkaidō and Nakasendō, with post towns (_shukuba_) and checkpoints (_sekisho_) where travellers need permits. A checkpoint is a natural chapter gate.
+- **Christianity is banned** from 1614. Hidden Christians (_kakure kirishitan_) in Kyūshū add a secret-faith thread and a fresh kind of ghost.
+- **The danka system** (from the 1630s) forces every household to register with a Buddhist temple. Temples hold death records, which makes them the game's archive of who died and how.
+- **Hyaku monogatari kaidankai** ("gathering of a hundred supernatural tales") is a period parlour game: a hundred candles, one snuffed per story, and something arrives when the last goes out. It is a strong framing device or a hub mechanic.
+- **Kaidan literature** blooms later in the Edo period, so in 1600s terms these are still oral stories, rumours and temple records, not famous books. The player hears the legend before it becomes a legend.
+
+**Who exorcised spirits in this era**
+
+|   |   |   |
+|---|---|---|
+|Practitioner|Tradition|Methods useful for gameplay|
+|_Onmyōji_|Onmyōdō (yin-yang divination), once court-sanctioned, by 1600 partly controlled by the Tsuchimikado family|Divination, _shikigami_ (summoned servant spirits), protective talismans, calendar and direction taboos (_katatagae_)|
+|Buddhist priest|Shingon and Tendai esoteric Buddhism|Mantras, sutra recitation, _goma_ fire rites, _segaki_ offerings to hungry ghosts, memorial services that let the dead rest|
+|Shinto priest / _miko_|Shrine Shinto|_Harae_ purification with salt, water and the _haraegushi_ wand, _shimenawa_ sacred ropes that seal places, spirit-mediumship by shrine maidens|
+|_Yamabushi_ / _shugenja_|Shugendō mountain asceticism|Fire-walking, conch-shell calls, the _kuji-in_ nine hand seals, physical binding and confrontation|
+|_Itako_ / _ichiko_|Folk mediums, often blind women in the north|Letting the dead speak through them, which is how a ghost testifies|
+
+The protagonist's clan can plausibly blend all five. A syncretic, mostly unofficial lineage is historically believable, since Shinto and Buddhism were fused (_shinbutsu shūgō_) until 1868. It also explains why such a clan had enemies among both spirits and the authorities.
+
+## Folklore deep dive
+
+Japanese horror rests on a few ideas that differ sharply from Western horror, and each one can become a game rule. Below are the core beliefs, then the types of entity, then a catalogue of legends to draw cases from.
+
+### Core beliefs that drive the horror
+
+1. **Kegare (impurity).** Death, blood and decay pollute people and places. Pollution spreads by contact and must be washed away (_harae_). Game use: a visible corruption meter on locations and on the protagonist.
+2. **Reikon and the 49 days.** Every person has a soul (_reikon_). After death it waits 49 days for proper rites, then joins the ancestors. Murder, suicide, no burial, or a powerful emotion at the moment of death traps it as a _yūrei_. Game use: some cases are rooted in a broken funeral rite, and fixing it is part of the solution.
+3. **Urami (grudge).** A spirit consumed by resentment becomes an _onryō_, and its curse spreads to anyone who enters its story, guilty or not. A grudge can be justified and still be monstrous. Game use: the curse is contagious, so the protagonist's own hatred can be infected or amplified.
+4. **Not every spirit is wronged.** Folklore is full of beings with no grievance at all: yōkai that hunt because they are hungry, oni that enjoy cruelty, ghosts that lie. In Lafcadio Hearn's "Rokuro-Kubi", the monk who kills the head-eating family is the hero. Game use: some entities use a sad backstory as bait, and mercy toward them gets people killed.
+5. **Giri and ninjō (duty vs feeling).** Many kaidan are tragedies of obligation: a wife bound to a cruel husband, a servant blamed to protect a master. Game use: moral choices where honouring social duty and doing the humane thing point in opposite directions.
+6. **Mono no aware and impermanence.** Many ghosts are sad before they are scary, but sadness is not innocence. The best endings release the dead with grief, not victory, when release is what they deserve.
+7. **Kotodama (word spirit).** Words and names have power. Knowing a spirit's true name, or getting it to speak its story, gives you power over it. Game use: names are key items, and a spirit that gives a false name is a warning sign.
+8. **Boundaries.** Spirits gather at thresholds: wells, bridges, crossroads, the edge of a village, dusk (_ōmagatoki_, "the hour of meeting demons"), and the summer Obon festival when the dead return. Game use: time of day and location gate when an entity can be confronted.
+
+### Types of entity
+
+|   |   |   |   |
+|---|---|---|---|
+|Category|What it is|Classic traits|Best gameplay role|
+|_Yūrei_|Ghost of a dead human|White burial kimono, long black hair, no feet, hovering _hitodama_ fire-orbs|The victim to understand and release|
+|_Onryō_|Vengeful ghost, a yūrei turned by grudge|Kills indiscriminately, curses bloodlines, grows stronger the more it kills|Main antagonist of most cases; mirror of the protagonist|
+|_Ikiryō_|Living spirit, a soul that leaves a living person through jealousy or rage|The person often doesn't know they are doing it|Twist reveal: the culprit is alive and unaware|
+|_Yōkai_|Broad class of strange beings, mischievous to deadly|Animal shapeshifters (kitsune, tanuki, bakeneko), creatures of places (kappa, nure-onna)|Wildcards that negotiate, trick or bargain|
+|_Tsukumogami_|Tools that gain a soul after 100 years|Lanterns, umbrellas, mirrors, combs that resent being discarded|Object-based puzzles; tie-in to the clan's mirror|
+|_Oni_|Demons or ogres, sometimes humans transformed by evil|Horns, great strength, cannibalism|Combat-heavy cases; a human who became an oni through hatred|
+|_Kami_ (aramitama)|Gods with a rough, violent aspect when angered or neglected|Curses whole villages, demands rites|Cases solved by restoring worship, not by fighting|
+|_Gaki_|Hungry ghosts in Buddhist cosmology, punished for greed|Endless hunger, swollen bellies|Famine and plague cases; solved with _segaki_ offerings|
+
+### Catalogue of legends worth adapting
+
+|                                         |                                                                                                                                    |                                     |                           |
+| --------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------- | ------------------------- |
+| Legend                                  | Core story                                                                                                                         | Theme                               | Where it fits             |
+| **Yotsuya Kaidan** (Oiwa)               | Iemon poisons his wife Oiwa to marry a richer woman. Her face is disfigured; she dies cursing him and haunts him into madness.     | Betrayal, vanity, a husband's guilt | Edo                       |
+| **Bancho Sarayashiki** (Okiku)          | A servant falsely accused of breaking one of ten precious plates is thrown into a well. Each night she counts to nine and shrieks. | False accusation, class cruelty     | Himeji Castle well        |
+| **Botan Dōrō** (Peony Lantern)          | A widower is visited nightly by a beautiful woman with a peony lantern. She is a corpse, and the love is draining his life.        | Love beyond death, consent, grief   | Edo or Nagasaki at Obon   |
+| **Kuchisake-onna**                      | A woman with a slit mouth asks "Am I pretty?" Any answer can be fatal.                                                             | Vanity, punishment, riddles         | Night roads of any city   |
+| **Yuki-onna**                           | Snow woman who freezes travellers, spares one youth on condition of silence, later marries him unrecognised.                       | Promises, secrets                   | Northern mountain village |
+| **Ubume**                               | Ghost of a woman who died in childbirth, asking passers-by to hold her baby, which grows heavier.                                  | Grief, burden, debt                 | Any village bridge        |
+| **Kiyohime / Dōjōji**                   | A woman spurned by a monk turns into a serpent and burns him alive inside the temple bell.                                         | Obsession, broken vows              | Temple town (Wakayama)    |
+| **Tamamo-no-Mae**                       | A nine-tailed fox poses as a court lady, is killed, and becomes the poisonous Sessho-seki (killing stone).                         | Deception, sealed evil              | Nasu, Tochigi             |
+| **Sugawara no Michizane**               | A wronged minister dies in exile; lightning, plague and fires follow until he is deified as Tenjin.                                | Appeasement by worship              | Kyoto / Dazaifu           |
+| **Taira no Masakado**                   | A rebel's severed head flies home; his grave curses anyone who disturbs it.                                                        | Ancestor honour, political death    | Edo                       |
+| **Rokurokubi / Nukekubi**               | Women whose necks stretch, or whose heads detach and hunt, at night.                                                               | Hidden double lives                 | Inn on the road           |
+| **Nure-onna**                           | Snake-bodied woman at riverbanks holding a "baby" bundle, which pins victims while she feeds.                                      | Lures, rivers                       | Fishing village           |
+| **Kitsune possession** (_kitsunetsuki_) | Fox spirits possess people, usually women; families accused of keeping foxes are shunned.                                          | Scapegoating, madness               | Inari shrine town         |
+| **Jorogumo**                            | A spider that takes the form of a seductive woman and binds men in silk at a waterfall.                                            | Predation, desire                   | Waterfall near Izu        |
+| **Shuten-dōji**                         | Oni king of Mt Ōe, slain by a disguised warrior who poisons his sake.                                                              | Deception against a monster         | Mountain bandits case     |
+| **Hashihime**                           | Jealous woman of Uji Bridge who became a demon, sometimes linked to the ushi no toki mairi curse ritual.                           | Jealousy, curse-making              | Uji, Kyoto                |
+
+**Ushi no toki mairi** ("shrine visit at the hour of the ox") deserves its own note. Between 1 and 3 a.m., a person in white, with three lit candles on an iron crown, nails a straw doll (_wara ningyō_) to a sacred tree for seven nights to curse an enemy. If anyone sees them, the curse rebounds. It is the perfect ritual for the protagonist's revenge path: a real folk curse they could choose to perform.
+
+**Accuracy note.** Several of these tales were written down or staged after 1650 (Yotsuya Kaidan in 1825, the famous Sarayashiki versions in the 1700s). In-game, present them as fresh rumours whose "true" version the player uncovers, which neatly explains why the player's ending differs from the later famous one.
+
+## City chapters
+
+The game opens directly in Himeji, with no prologue, and runs through seven cases and a finale. The entities are deliberately mixed: wronged dead, predators, a harmless ghost, a nature spirit with no grudge at all, a lying yōkai and a living curser. Four of the verdicts are reframed by facts the player learns later.
+
+|     |                             |                               |                                              |                                            |                         |
+| --- | --------------------------- | ----------------------------- | -------------------------------------------- | ------------------------------------------ | ----------------------- |
+| #   | City (period name)          | Legend                        | What the entity really is                    | Primary approach                           | Reframed later?         |
+| 1   | Himeji, Harima              | Okiku and the plates          | A wronged servant who was also a murderer    | Investigation and testimony                | Yes, in Edo             |
+| 2   | Mountain inn, Kai province  | Nukekubi (Rokuro-kubi)        | Predators using a sad story as bait          | Suspicion and folklore knowledge           | Yes, in Nasu            |
+| 3   | Edo, Yotsuya                | Oiwa                          | A true victim whose justice is cruel         | Pressure on the living, limiting the ghost | Yes, in Kyoto           |
+| 4   | Nagasaki at Obon            | Peony Lantern                 | A harmless ghost; the danger is human        | Restraint and observation                  | Yes, in Dewa            |
+| 5   | Snow village, Dewa province | Yuki-onna                     | A nature spirit bound by rules, not a grudge | Keeping a promise, silence                 | No, this verdict stands |
+| 6   | Nasu, Shimotsuke            | Tamamo-no-Mae, killing stone  | An ancient liar who tells useful truths      | Wit and bargaining                         | Partly, at Osorezan     |
+| 7   | Kyoto, Kifune shrine        | Hashihime, ushi no toki mairi | A living woman becoming a demon              | Restraint, talking her down                | It reframes the player  |
+| 8   | Osorezan, Mutsu             | Finale                        | The faceless woman                           | Everything learned                         | —                       |
+
+**Recurring figures on the road**
+
+- **Kuchisake-onna** appears between cities with her question, "Am I pretty?" Each meeting tests a different folk trick (answering "so-so", throwing candy, a magic word). She is never explained and has no backstory to uncover. She is the game's quiet reminder that some things are simply malicious.
+- **Jōkai**, a _yamabushi_ rival who destroys every spirit he meets. He is right about the inn and wrong about Nagasaki. He keeps turning up to remind the player of their past verdicts, and his own record is no better or worse than theirs.
+
+### 1. Himeji: the counting well
+
+**Legend.** Okiku, a castle servant, is accused of losing one of ten heirloom plates and thrown into a well. Each night she counts to nine and wails.
+
+**Case setup.** Servants are dying, found drowned in dry rooms. The castle steward hires the player quietly to avoid scandal. This is the player's first case on screen; the game doesn't explain who they are beyond their name and their mirror.
+
+**What it seems to be.** A textbook wronged ghost. The steward's son broke the plate and blamed Okiku. A travelling exorcist then sealed the well, trapping her instead of releasing her. The seal bears the Kagami crest.
+
+**Approach: investigation.** Interview servants, inspect the plate cabinet, read the temple death register. The case is built to teach the player that understanding a ghost leads to the best ending.
+
+**Endings.**
+
+- **Purified.** Find the broken plate's shards, bring them to the well, and say "ten" for her. Okiku stops counting and is given a proper funeral. The steward's son is disgraced.
+- **Sealed.** Reinforce the old Kagami seal. Deaths stop, the counting continues.
+- **Destroyed.** Exorcise by force. Okiku is annihilated and the son is never exposed.
+
+**Later revelation (Edo).** A retired Himeji physician tells the player that the lord's infant heir died of poison a week before Okiku's death. She poisoned him for a rival house. The plate was a pretext to kill her without admitting a poisoning in the lord's household, and the son broke it on his father's order. If the player purified her, the heir's small ghost is still in the castle, and they can return to it in an optional scene.
+
+**Backstory fragment.** The counting triggers the player's first memory of the massacre night: their mother counting the compound's mirrors. "Nine. Where is the tenth?"
+
+### 2. The mountain inn: heads in the night
+
+**Legend.** In Hearn's "Rokuro-Kubi", a monk shelters with a family of woodcutters whose heads leave their bodies at night to hunt travellers. He moves one headless body, the heads cannot rejoin, and he survives. In the folklore, these _nukekubi_ die if their bodies are moved before dawn.
+
+**Case setup.** On the Kōshū road, a family running a mountain inn begs the player for help. They say an ancestor wronged by a lord cursed them to sleepwalk, and they weep as they tell it. Travellers have been vanishing.
+
+**What it really is.** Predators. The story is bait, and it changes slightly every time it is told. They never eat with their guests. After Himeji, the player is primed to believe them.
+
+**Approach: suspicion.** Spot the inconsistencies, test the names they give (false names are a tell), and stay awake. At the hour of the ox, find the headless bodies and move them.
+
+**Endings.**
+
+- **Destroyed (ideal).** Move the bodies; the heads die at dawn, screaming at the player.
+- **False purification.** Perform the rites they ask for. They thank the player tearfully, and that night a fellow traveller's head is missing. They return in the finale.
+- **Fled.** Leave in the night; the inn keeps feeding.
+
+Jōkai arrives the next morning. If the player tried to purify, he says nothing, which is worse than mockery.
+
+**Later revelation (Nasu).** Tamamo mentions that the eldest head was kept in the Kagami mirror for 80 years and walked free on the night of the massacre. The clan's catastrophe is feeding the countryside.
+
+**Backstory fragment.** The player remembers flying heads crossing the compound roof, seen from inside the walls. It is the first sign they were not on pilgrimage that night.
+
+### 3. Edo, Yotsuya: the swollen face
+
+**Legend.** Iemon poisons his wife Oiwa to marry into wealth. Her face swells and her hair falls out; she dies cursing him, and her ghost appears in lanterns and on the face of his new bride.
+
+**Case setup.** A rising samurai, Iemon, hires the player to stop "a demon" attacking his household. His new wife's face has begun to droop, and she is pregnant.
+
+**What it really is.** A true victim whose grudge is entirely justified. It is also merciless: her curse will kill the innocent bride and the unborn child along with Iemon.
+
+**Approach: pressure on the living, limits on the ghost.** Gather evidence (the apothecary who sold the poison, a servant's testimony) and force a public confession. Then convince Oiwa that a confession is enough, which she does not believe.
+
+**Endings.**
+
+- **Purified.** Iemon confesses before his lord; Oiwa is enshrined as a local guardian (as the real Oiwa Inari shrine in Yotsuya honours her) and spares the bride.
+- **Justice by blood.** Let Oiwa take Iemon. The bride and child die too.
+- **Destroyed.** Exorcise Oiwa for the client. He stays free and pays well.
+- **Sealed.** Ward the household and leave. Oiwa keeps killing elsewhere.
+
+**Later revelation (Kyoto).** If Oiwa was enshrined, her shrine has become a place where people pray for revenge. The Kyoto curser bought her straw doll there. Mercy kept Oiwa's grudge alive in other people.
+
+**Backstory fragment.** Oiwa can see the dead standing around the player. She says they all speak the same first syllable of a name, _A_. She also repeats the clan elder's last word, which the player has never heard before: "_kaese_" ("return it").
+
+### 4. Nagasaki at Obon: the peony lantern
+
+**Legend.** During Obon, a lonely man is visited each night by a beautiful woman carrying a peony lantern. A neighbour peeks in and sees him embracing a skeleton. In the classic telling, the visits kill him.
+
+**Case setup.** A young interpreter at the Dutch trading post is wasting away. His family has covered the house in Buddhist talismans, but the visits continue.
+
+**What it really is.** A harmless ghost: a hidden Christian executed in the 1620s, whose soul Buddhist rites can't reach. She is not draining him. He has consumption, a mundane illness. The real danger is the magistrate's informers watching the house. After the inn, players expecting a predator will be tempted to destroy her.
+
+**Approach: restraint and observation.** Work out her faith from clues (a cross hidden in the lantern, Latin prayer fragments), notice that the sickness follows no ghostly pattern, and find a physician.
+
+**Endings.**
+
+- **Released.** Hold a secret rite with the local hidden Christians. She departs and the interpreter recovers with treatment.
+- **Left in peace.** Leave her be. She keeps him company until he dies of his illness, comforted.
+- **Destroyed.** Burn the lantern. A harmless soul is annihilated, and Jōkai approves.
+
+**Later revelation (Dewa).** If the interpreter recovered, word reaches the player that he informed on the hidden Christians who helped with the rite, to protect his post. They were executed. The ghost never hurt anyone; the kind ending did.
+
+**Backstory fragment.** At the trading post the player finds a Kagami ledger, sold off years ago, listing spirits the clan "stored" instead of releasing. Harmless ones are listed too, marked "kept for strength". The second syllable of the name, _ka_, is written in its margin.
+
+### 5. Dewa snow village: the woman in the white
+
+**Legend.** Yuki-onna freezes two woodcutters in a storm but spares the young one, on the condition he never speaks of her. Years later his beloved wife turns out to be her; when he tells the story, she leaves.
+
+**Case setup.** A mountain village is losing travellers every winter. The villagers blame the snow woman and want her destroyed.
+
+**What it really is.** Neither ghost nor victim. She is a spirit of the snow with no grudge, following rules older than people. She has killed travellers, and the villagers have robbed the bodies. Buddhist and Shinto purification does nothing to her, because there is no human soul to release.
+
+**Approach: keeping a promise.** Early on the player is spared by the snow woman under the same oath of silence. Every conversation becomes a test: the villagers interrogate them, and speaking of her breaks the oath. An _itako_ medium can let the frozen dead testify instead.
+
+**Endings.**
+
+- **Reconciled.** Expose the village through the dead's testimony and keep the oath. She stays with her husband and children, and the passes stay deadly in winter.
+- **Broken oath.** Tell the truth directly. She vanishes and the player is cursed with cold for the rest of the game.
+- **Destroyed.** Help the village kill her at great cost. Her family freezes the next winter.
+
+**No later revelation.** This is the one case whose facts never change, so the player has one fixed point to measure the others against.
+
+**Backstory fragment.** An old woodcutter saw the massacre from a ridge. "A woman with no face walked out of a mirror, and the fire followed her. And a child ran out of the cedar grove behind the house, at the hour of the ox."
+
+### 6. Nasu: the killing stone
+
+**Legend.** The nine-tailed fox Tamamo-no-Mae, exposed as a monster at the imperial court, was slain on the Nasu plain. Her body became the _Sessho-seki_, a boulder that kills anything that touches it.
+
+**Case setup.** Pilgrims are dying near the stone, and a young monk is attempting to split it to release or destroy her.
+
+**What it really is.** A genuinely malevolent, ancient yōkai who is also the best-informed witness in the game. Long ago a Kagami ancestor tried to seal her into the clan mirror and failed.
+
+**Approach: wit and bargaining.** Tamamo can't be beaten in a straight fight and lies constantly. The player trades riddles, stories and favours. She makes three claims about the mirror, and the player has to judge which are true.
+
+**Endings.**
+
+- **Pact.** She trades the mirror's secret for a promise to return one day and break the stone. A dangerous ally for the finale.
+- **Sealed.** Help the monk reinforce the stone. Safe, and the secret stays buried.
+- **Released.** The monk breaks the stone. Tamamo escapes and becomes a wildcard in the finale.
+
+**Her three claims.** "Your mirror is a jar, and jars get full." "The woman who came out of it was nothing but a victim." "You opened the lid yourself." One of them is a lie, and the finale shows which.
+
+### 7. Kyoto, Kifune shrine: the woman with the candles
+
+**Legend.** The jealous Hashihime of Uji performed a curse ritual until she became a living demon. Kifune shrine is traditionally linked to the _ushi no toki mairi_ curse.
+
+**Case setup.** Members of a merchant family are dying one by one. Straw dolls are found nailed to the cedars at Kifune.
+
+**What it really is.** A living young woman whose family the merchants ruined. Each night of the ritual she becomes more of an _ikiryō_. By the seventh night she will be an oni forever.
+
+**Approach: restraint.** Violence against her completes her transformation. The player can only talk, witness and offer another way. If the player's grudge is high, she recognises them as kin and invites them to join her.
+
+**Endings.**
+
+- **Turned back.** She stops before the seventh night and chooses to live; the merchants' crime is exposed through ordinary means.
+- **Destroyed.** Kill her or break the ritual by force. The curse rebounds onto the player.
+- **Joined.** The player helps her finish. The merchants die, she becomes an oni, and the player learns the ritual for the finale.
+
+**Backstory fragment.** On the seventh night, the player sees their reflection in her iron crown and the memory breaks open. As a resentful apprentice, punished by the clan elder, they performed this same curse against him in the cedar grove behind the compound. The seventh night was the night of the massacre. The third syllable, _ne_, is the name they heard whispered from the mirror while they knelt there.
+
+### 8. Osorezan: the gate of the dead
+
+Osorezan in the far north is one of Japan's three most sacred places and is traditionally a gateway to the underworld, with volcanic wastes, a sulphur lake and _itako_ mediums who channel the dead. It is the natural final stage. The main arc section below describes the finale.
+
+## Approach system
+
+Every case turns on two questions: what is this entity really, and what does it deserve? The same act means different things depending on the answer, so no tool or ending is always right.
+
+### What each outcome means, by entity
+
+|   |   |   |   |
+|---|---|---|---|
+|Outcome|On a wronged soul|On a predator or liar|On a nature spirit or yōkai|
+|**Purify** (_jōbutsu_)|Release; the best result|False purification: it plays along and returns later|Nothing happens; no human soul to release|
+|**Seal** (_fūin_)|Endless suffering, but safe|Safe for now|Works, but makes a lasting enemy|
+|**Destroy** (_metsu_)|Cruel; the soul is annihilated|Often the only safe choice|Possible only at great cost|
+|**Bargain or leave**|Rarely enough|Deadly|Often the best result|
+
+Each sealed spirit also adds weight to the clan mirror, and the finale shows why that matters.
+
+### The exorcist's toolkit
+
+Each tool is drawn from real practice. Tools cost resources (salt, paper, incense, the protagonist's stamina and sanity), so the player can't brute-force everything.
+
+|   |   |   |
+|---|---|---|
+|Tool|Source tradition|What it does in play|
+|Salt and water (_harae_)|Shinto|Purify a room, break minor possession, mark safe ground|
+|_Ofuda_ talismans|Shinto, Onmyōdō|Ward doors, bind weak spirits, reveal hidden writing|
+|_Shimenawa_ rope|Shinto|Seal a location; the main Seal tool|
+|Sutra recitation|Buddhism|Calm spirits enough to talk; needed for most Purify endings|
+|_Kuji-in_ nine hand seals|Shugendō, esoteric Buddhism|Combat and binding; a quick sequence in confrontations|
+|_Shikigami_|Onmyōdō|A paper familiar that scouts rooms and eavesdrops|
+|Divination|Onmyōdō|Reveals lucky and unlucky directions and times; a hint system that can be wrong|
+|_Itako_ mediumship|Folk practice|Lets a dead witness testify, at a sanity cost; the dead can lie too|
+|Clan mirror|The game's own invention|Shows a spirit's form and memories, but only the memories it chooses to show; can also swallow a spirit (Seal)|
+|_Segaki_ and memorial rites|Buddhism|Feed and honour the dead; the core of most Purify endings|
+
+### Reading what an entity is
+
+The player never gets a label that says "victim" or "predator". They have to infer it from clues like these, and some clues mislead:
+
+- **Consistency.** True stories stay the same when retold; bait changes in the details.
+- **Names.** A spirit that gives a false or borrowed name is hiding something.
+- **Who it harms.** A wronged ghost usually targets those connected to its wrong; a predator takes whoever is near.
+- **Rites.** Purification calms a human soul and does nothing to a yōkai; a liar will fake being calmed.
+- **Living testimony.** Records and witnesses are often more reliable than the dead, and sometimes less.
+
+### Verdicts that age
+
+The player's journal keeps a record of every verdict. When a later chapter reveals new facts, the old entry is annotated in a different hand, and the earlier choice stays as it was. The game never lets the player go back and redo it; at most it offers an optional return scene.
+
+|   |   |   |   |
+|---|---|---|---|
+|Case|What the player likely chose|What they learn later|Where|
+|Himeji|Purified Okiku, exposed the son|Okiku poisoned the heir; the son obeyed orders|Edo|
+|Mountain inn|Destroyed the heads|They escaped from the Kagami mirror; the clan made them a danger again|Nasu|
+|Edo|Enshrined Oiwa|Her shrine now feeds other people's curses|Kyoto|
+|Nagasaki|Released the ghost, saved the interpreter|He informed on the people who helped|Dewa|
+|Dewa|Kept the oath|Never changes; the fixed point|—|
+
+The pattern is deliberate: the obviously kind choices get reframed most often, but never in a way that makes cruelty the right answer either.
+
+### The grudge meter (urami)
+
+A semi-visible stat for the protagonist's hatred. It rises with cruelty and revenge, but destroying a genuine predator does not raise it, and purifying a predator out of pity can.
+
+- **High grudge:** stronger in combat, harder to deceive, but wronged spirits treat the player as one of their own and the Kyoto curser invites them to join her. The protagonist's portrait slowly gains onryō features.
+- **Low grudge:** weaker attacks and more trusting, so predators find them easier prey. Wronged spirits speak more freely.
+
+Neither end is safe, which keeps the player from optimising the meter and makes them judge each case on its own.
+
+## Main arc: the faceless woman
+
+The clan's killer is the clan's own oldest sin. She is a victim, a monster, or both, and the protagonist may have helped set her free. The finale tests whether the player can judge her as carefully as they judged everyone else.
+
+### Who she is (proposed)
+
+The game offers three accounts of her that don't agree, and the truth is a blend of all three.
+
+- **The clan's account.** The Kagami ledger calls her a demon the founders bound into the great bronze mirror when it was cast, three centuries ago.
+- **Tamamo's account.** A girl named Akane, given as a _hitobashira_ ("human pillar") sacrifice at the casting. The clan erased her name from every record and her face from every image, which is why she appears faceless, like a _noppera-bō_.
+- **The truth.** Akane was a sacrifice. But for generations the clan swallowed spirits into the mirror instead of releasing them: wronged ghosts, harmless ones, and predators like the inn's eldest head. Over the centuries they grew around her. The faceless woman is Akane wearing them, or them wearing Akane, and even she isn't sure which. Tamamo's claim that she was "nothing but a victim" is the lie.
+
+### The massacre night, as it is finally pieced together
+
+- The compound's mirrors were linked to the master mirror, the tenth.
+- The protagonist, an apprentice punished and humiliated by the clan elder, performed _ushi no toki mairi_ against him in the cedar grove for seven nights.
+- On the seventh night the elder's mirror cracked, the linked mirrors broke, and the faceless woman walked out with everything that had been stored.
+- The family died facing the wall, unable to look at her. The protagonist fled carrying the master mirror and buried the memory under a story about a pilgrimage.
+- The itako at Osorezan says the jar was so full it would have broken within the year anyway. The player never learns for certain whether their curse caused the massacre or only decided the night.
+- The elder's last word, "_kaese_" ("return it"), could mean "return her name", "return the mirror" or "take revenge". The game never settles it.
+
+### How the backstory surfaces
+
+There is no prologue. The player starts the game believing the rumour version, and each city gives one memory fragment or piece of evidence that quietly contradicts it.
+
+|   |   |   |
+|---|---|---|
+|City|Fragment|What it undermines|
+|Himeji|Mother counting the mirrors: "Where is the tenth?"|The protagonist had the master mirror that night|
+|Mountain inn|Heads crossing the roof, seen from inside the walls|"I was away on pilgrimage"|
+|Edo|The dead share the syllable **A**; the word "_kaese_"|That the killer is a stranger|
+|Nagasaki|The ledger of stored spirits; the syllable **ka**|That the clan was righteous|
+|Dewa|A faceless woman left a mirror; a child ran from the cedar grove at the hour of the ox|The protagonist's innocence|
+|Nasu|Tamamo's three claims about the mirror|That the protagonist knows the truth at all|
+|Kyoto|The iron crown; the curse; the syllable **ne**|Everything: the protagonist cursed their own clan|
+|Osorezan|An itako channels Akane's mother and the elder; they disagree|That there is one true story|
+
+### The finale at Osorezan
+
+The faceless woman waits at the sulphur lake on the night of the summer Obon. Which ending the player can reach depends on whether they know her name and have learned to tell a wronged soul from what hides inside one.
+
+[embed: node/e4be194f-40dc]
+
+The true ending needs all three name syllables and a record of reading entities correctly, especially at the inn and in Nagasaki. Players who judged badly can only end the story by force or by repeating the clan's mistake.
+
+- **True ending: Judged.** The player speaks Akane's name and confesses their curse to her. They release her and the wronged souls in the mirror, and destroy the predators that grew inside it. Who helps depends on earlier verdicts: Oiwa, the snow woman, Tamamo if a pact was made, even Jōkai for the destruction. The mirror goes quiet.
+- **Curse ending: Onryō.** The player finishes the curse they began as a child and turns it on her. It works. The final image is the protagonist lying in the ruined compound, face turned to the wall.
+- **Revenge ending: Shattered.** The player smashes the mirror. Akane dies, and so does every soul ever stored in it, wronged or not, including any the player sealed.
+- **Cycle ending: Sealed.** The player binds her back into the mirror and rebuilds the clan. A generation later, a new apprentice opens the ledger.
+- **Trap ending: Mercy for all.** A player who tries to purify everything releases Akane, but the predators slip out with her. The epilogue shows the mountain inn reopened. This is reachable from the true-ending path if the player misjudges at the last step.
+
+**Why it works.** The player arrives at Osorezan having learned that mercy and force are each right sometimes, and that their earlier certainty was often wrong. The finale asks them to make the hardest judgement of the game about the one ghost they hate, while knowing their own hands are not clean.
+
+## Horror craft
+
+Japanese horror frightens through stillness, wrongness and sorrow, so a visual novel's static images and controlled pacing suit it well. The techniques below translate the tradition into VN tools.
+
+### Visual language
+
+- **Ukiyo-e and kaidan art as reference.** Study Tsukioka Yoshitoshi's _New Forms of Thirty-Six Ghosts_, Katsushika Hokusai's _One Hundred Ghost Stories_ (Oiwa in the lantern, Okiku rising from the well) and Toriyama Sekien's yōkai encyclopedias. A woodblock-print look, with flat colour and hard ink lines, sets the game apart.
+- **The yūrei silhouette.** White burial kimono (_shiroshozōku_), triangular forehead cloth (_hitai-kakushi_), long loose black hair, hands hanging limp at the wrist, no visible feet. Players know it on sight; break it only for effect.
+- **Wrongness in the familiar.** A sliding door open one more panel than before. A reflection that blinks late. A servant who has always been there but whom no one else greets. Change background art slightly between visits.
+- **Darkness with one light source.** Edo interiors were lit by _andon_ paper lanterns and candles. Limit every night scene to one light and let the edges hide things.
+- **Colour code.** Keep the palette muted; reserve vivid red for blood, the protagonist's grudge and Akane's name.
+
+### Sound
+
+- **Silence first.** Long silences make small sounds terrifying. Many classic kaidan scenes are almost wordless.
+- **Period sounds.** The _hyōshigi_ clappers of the night watch, temple bells, the _shakuhachi_ flute, wind chimes in a dead calm, a _biwa_ lute for storytelling scenes.
+- **The signature sound per entity.** Okiku's counting, the clack of a peony lantern's geta sandals, snow creaking under weight that isn't there. Introduce the sound before the entity is seen.
+- **Noh and kabuki cues.** The tsuke clappers that mark a ghost's entrance in kabuki, or the sudden cry of a Noh flute, give scares a culturally native shape.
+
+### Pacing
+
+- **The kaidan structure.** Ordinary life, small wrongness, the story behind it, the confrontation, the sad aftermath. Give each city roughly that rhythm.
+- **Hyaku monogatari as the hub.** Between cities, the protagonist lights candles at an inn and tells the story of the last case. Each candle snuffed is one city done. The hundredth candle is Osorezan. When a later revelation reframes a case, the player's earlier retelling is replayed with the new facts, and they hear how wrong they sounded.
+- **Scares earned by dread.** Aim for one sharp scare per city at most. Lingering images, text that types slower, and choices on a timer do more work than jump scares.
+- **Sorrow after fear.** End every release on grief, not triumph, and let some victories feel uneasy before the player knows why. That contrast is what players will remember.
+
+### Interface ideas
+
+- **Text corruption.** When the grudge or a curse is strong, dialogue text flickers, repeats, or shows the wrong speaker name.
+- **The mirror lens.** A toggle that shows the scene through the clan mirror: spirits visible, and sometimes something standing behind the player.
+- **Talisman inventory as paper slips.** Physical-feeling items that burn or tear when used.
+- **Fourth-wall touches, sparingly.** The counting ghost counts the player's save files. Use once, not as a habit.
+
+### Cultural care
+
+These are living religious traditions. Shrines, temples, the Oiwa Inari shrine and Osorezan are real places of worship. Depict priests, rites and hidden Christians with respect, consult a Japanese cultural reader before release, and avoid treating real sacred sites as monster lairs.
+
+## Sources and further reading
+
+This doc was written from general knowledge of Japanese folklore and history; no web pages were checked for it. Verify dates and place details against the works below before they go into the script.
+
+**Primary and classic texts**
+
+- Lafcadio Hearn, _Kwaidan: Stories and Studies of Strange Things_ (1904). The best-known English source for Yuki-onna, Rokurokubi and many others.
+- Ueda Akinari, _Ugetsu Monogatari_ (_Tales of Moonlight and Rain_, 1776). Elegant, sorrowful Edo ghost stories; a tone model.
+- Tsuruya Nanboku IV, _Tōkaidō Yotsuya Kaidan_ (kabuki play, 1825). The definitive Oiwa story.
+- Toriyama Sekien, _Gazu Hyakki Yagō_ (1776) and sequels. The illustrated yōkai catalogue behind most modern designs.
+
+**Modern reference books**
+
+- Michael Dylan Foster, _The Book of Yōkai_ (2015) and _Pandemonium and Parade_ (2009).
+- Zack Davisson, _Yūrei: The Japanese Ghost_ (2015). Strong on onryō, Okiku and Oiwa.
+- Matthew Meyer, _The Night Parade of One Hundred Demons_ (2015). An illustrated field guide, handy for art direction.
+- Noriko T. Reider, _Japanese Demon Lore: Oni from Ancient Times to the Present_ (2010).
+
+**Games and films to study (and differentiate from)**
+
+- _Fatal Frame / Project Zero_ series. Its camera that captures ghosts is close to the clan-mirror idea; keep the mirror's role as a moral "jar" central so it reads as distinct.
+- _Kwaidan_ (dir. Masaki Kobayashi, 1964) and _Ugetsu_ (dir. Kenji Mizoguchi, 1953). Visual and pacing references.
+- _Ring_ (1998) and _Ju-on_ (2002). The modern onryō template, useful for how a curse spreads to the innocent.
