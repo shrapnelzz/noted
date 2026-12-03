@@ -1,0 +1,498 @@
+Kaese — Audio Asset Plan
+Dec 4, 2026 · @Shreyas Nambiar
+Kaese needs about 110 new audio files to sound finished; today it has 3 music tracks and 2 effects, and synthesises the rest.
+How audio works today
+The game finds sound by file name under Kaese/assets/game/, the same way it finds images. Drop a file in with the right name, refresh, and it plays. No code change is needed except where a row below says needs a script hook.
+Kind
+Folder
+Lookup order
+When nothing is there
+Music
+music/
+scene (<script>__<scene>) → key scene (<city>__key, then key) → script (<city>)
+Silence (the default, on purpose)
+Ambience
+ambience/
+scene → background name → script; memory during fragments
+Built-in synthesised layers (wind, drone, fire, sea, crickets…)
+Sound effect
+sfx/
+by name, when the script emits { sfx: 'name' }
+Silence
+Signature
+signature/
+the speaker's portrait name, the first time they speak in a scene
+Silence
+What exists now:
+• Music: hub.ogg and finale.ogg (shakuhachi, Shika no Tōne), kyoto.ogg (koto).
+• Effects: bell (temple bell, when a candle is lit) and flute (opening and finale), both read from assets/audio/candidates/, not from sfx/.
+• Ambience and signatures: none. Every scene runs on the synthesised stand-ins.
+• Unused candidates: wind, rain, cicada and wind-chime recordings sit in assets/audio/candidates/. The biwa and koto clips named De-… are spoken pronunciations, not instruments.
+Formats: ogg (preferred) or mp3. Loops must be seamless. The engine plays music at about 55% and ambience at about 80% of the player's volume, so master everything at a similar loudness (around −16 LUFS for loops, −12 for effects).
+Sound direction
+The rule is restraint: silence and texture carry the fear, and music arrives only where a scene earns it. The setting is Japan in 1634, so everything should sound acoustic and period-plausible.
+• Instruments: shakuhachi (breath, the road, grief), biwa (narration, dread, plucked strikes), koto (Kyoto, court, Tamamo), taiko and hyōshigi clappers (confrontations), temple bell and rin bowl (rites, candles), nōkan flute (sudden shock, as in Noh), low male chant (sutra, Kuji-in).
+• Avoid: synth pads, orchestral strings, western choirs, jump-scare stingers on every scare, anything with a modern beat.
+• Kabuki conventions worth borrowing: the dorodoro drum roll that announces a ghost, and the sharp ki clap of hyōshigi to mark a turn.
+• Each spirit owns one sound (its signature), heard the first time it speaks in a scene. Keep these short (1–3 s) and dry so they never clash with the ambience.
+• Key scenes thin out: the engine already adds a low drone under confrontations. Key-scene music should be sparse (a drum, a held flute note) and leave room for it.
+• Memory fragments sound wrong: reversed bells, slowed voices, a mother counting under water. They are the one place where processing and distortion belong.
+Music — music/<name>
+29 tracks: 3 exist, 26 to add. City themes loop quietly under the whole case; key tracks replace them during the confrontation; scene tracks override both for one scene.
+File
+Plays
+Brief
+Length
+Have
+hub
+Inn between cities
+Solo shakuhachi, slow, warm and lonely
+2–3 min loop
+yes
+finale
+Osorezan
+Shakuhachi, sparse
+2–3 min loop
+yes
+kyoto
+Kyoto case
+Koto
+1–2 min loop
+yes
+title
+Title and save screens
+One held shakuhachi phrase over a low bell hum, long gaps
+1–2 min loop
+
+road
+The road, Kuchisake-onna meetings
+Distant shakuhachi, mostly wind, a phrase every 20 s
+1–2 min loop
+
+himeji
+Himeji case
+Plucked biwa, a slow count-like pulse of nine notes that never reaches ten
+1–2 min loop
+
+inn
+Mountain Inn
+Gentle, too-warm koto lullaby that slips out of tune over the loop
+1–2 min loop
+
+edo
+Edo, Yotsuya
+Shamisen and a damp, dripping rhythm; kabuki ghost-play mood
+1–2 min loop
+
+nagasaki
+Nagasaki at Obon
+Bon-odori drum and flute heard from far off, with a hidden plainchant line underneath
+1–2 min loop
+
+dewa
+Snow village
+Almost nothing: breathy shakuhachi harmonics, wind
+1–2 min loop
+
+nasu
+The killing stone
+Koto played wrongly sweet, a court melody bent half a step down
+1–2 min loop
+
+key
+Any confrontation without its own track
+Low taiko heartbeat and a held nōkan note
+1 min loop
+
+himeji__key
+Okiku, hour of the ox
+Biwa strikes on each count, silence where ten should be
+1 min loop
+
+inn__key
+The family begs at dawn
+The inn lullaby hummed by several voices, all slightly off
+1 min loop
+
+edo__key
+The confession before the lord
+Hyōshigi claps between long silences; lanterns guttering
+1 min loop
+
+nagasaki__key
+Who is helping you?
+A single plainchant voice against a distant bon drum
+1 min loop
+
+dewa__key
+The assembly
+Wind rising to a howl, one low drum
+1 min loop
+
+nasu__key
+The monk's hammer
+Koto tremolo, a fox-like rising flute
+1 min loop
+
+kyoto__key
+The seventh night
+An iron hammer on a nail as the pulse, three candle-hiss layers
+1 min loop
+
+finale__rite
+The seven-step rite
+Bell, rin bowl and chant building one layer per step
+2 min loop
+
+finale__e_named
+Named ending
+The hub shakuhachi theme, finally resolved
+1–2 min
+
+finale__e_judged_years
+Judged: years
+Same theme, slower, played by an older, rougher breath
+1–2 min
+
+finale__e_judged_sight
+Judged: sight
+Theme on koto, as if heard rather than seen
+1–2 min
+
+finale__e_judged_voice
+Judged: voice
+Theme with every melody note removed; only the bell
+1–2 min
+
+finale__e_judged_name
+Judged: name
+Theme played by a stranger on a street flute
+1–2 min
+
+finale__e_onryo
+Onryō ending
+The Kyoto hammer pulse, never stopping
+1–2 min
+
+finale__e_shattered
+Shattered ending
+Bronze crash, then shards ringing out to silence
+1 min
+
+finale__e_sealed
+Sealed ending
+The Himeji count, taken up again by a child's voice
+1–2 min
+
+finale__e_mercy
+Mercy for all
+The inn lullaby, in tune at last, with travellers' bells
+1–2 min
+
+Optional: finale__epilogue (a quiet medley of the city themes for the seven city fates) and hub__tell (a lower, softer variation of the hub theme while Tsuyu tells the story).
+Ambience — ambience/<name>
+Ambience is the biggest gain: it runs under every line of text, and today it is all synthesised. Make each a seamless 30–90 s loop with no melody.
+Core set (14). Named after the backgrounds, so each covers every scene that uses that background.
+File
+Replaces the stand-in
+Brief
+title
+drone, wind
+High mountain wind, a far temple bell every 30 s
+hub
+fire, drone
+Charcoal brazier crackle, rain on the eaves, an inn creaking at night
+road
+wind
+Wind through cedars, crows, straw sandals on packed earth now and then
+himeji
+wind
+Large wooden castle interior: draughts, distant footsteps, a sliding screen
+well
+drone, water drips
+Drips echoing deep in a stone shaft, a faint hollow wind, a frog
+inn
+fire, wind
+Mountain night: insects, wind in thatch, a hearth, a door rattling
+edo
+drone, crickets
+Rain on a canal, a dripping eave, crickets, a distant watchman's clappers
+nagasaki
+sea
+Harbour water against pilings, rigging, festival crowd far off
+dewa
+blizzard
+Blizzard on a mountain, snow hiss, timbers groaning under weight
+nasu
+steam vents, drone
+Hissing fumaroles, bubbling mud, no birds at all
+kyoto
+crickets, wind
+Kibune river rushing, wind high in old cedars, autumn insects
+night
+drone, crickets
+A quiet room at night: one insect, house settling, a far dog
+osorezan
+wind, steam
+Volcanic shore: steam, small pinwheels clicking in wind, crows, lake lapping
+memory
+dissonant drone
+Slowed, reversed bells and wind, muffled voices, a heartbeat
+Scene-specific (20). These follow the scene backgrounds already in the game, so a night scene stops sounding like every other night scene. Same lookup: ambience/<script>__<scene> wins over the background.
+File
+Brief
+himeji__day1
+Castle grounds by day: laundry flapping, temple crows, servants' murmur
+inn__evening
+Supper: bowls set down, chopsticks, a family breathing, nobody chewing
+inn__dawn
+Storehouse: dust, a rat, the door's iron bar creaking
+inn__hold
+Pre-dawn courtyard: absolute still, then first birds
+edo__night
+The hall at night: a paper lantern rustling though the air is still
+edo__hall
+A lord's audience hall: silk shifting, a cough, lantern flames
+edo__street
+Rainy Yotsuya street: umbrellas, geta on wet stone, a vendor's call
+nagasaki__night1
+Interpreter's house: paper talismans fluttering, a racking cough
+nagasaki__night2
+The doorstep: geta clacking slowly on stone, harbour bells
+nagasaki__cooper
+Workshop: candle, a barrel creak, whispered Latin very low
+nagasaki__judgement
+A jetty at night: water slapping a boat, floating lanterns bumping
+dewa__pass
+Full storm, no shelter, a woman's breath in the wind
+dewa__house
+Farmhouse: dying hearth, children sleeping, frost ticking on paper
+dewa__seance
+Shrine room: an itako's bell and rattle, wind like voices
+dewa__assembly
+Packed barn: murmuring villagers, wind banging the door
+nasu__vigil
+Monk's hut: fire, a sutra murmured in another room, a woman weeping outside
+nasu__audience
+The stone at night: steam, and under it a soft, amused breath
+kyoto__night5
+Cedar grove: insects stopping, three candles hissing, a far hammer
+kyoto__night6
+Deeper grove: no insects, roots creaking, footsteps that stop when you do
+kyoto__night7
+The last night: wind dropping to nothing, hammer close
+If finale__rite music is not made, an ambience/finale__rite of lake, steam and seven candle flames does the same job.
+Signature sounds — signature/<name>
+A signature plays once, the first time a character speaks in a scene, so the player learns to recognise who is near before reading a word. Names match the portrait files. Keep each 1–3 s.
+Spirits (do these first, 8):
+File
+Who
+Sound
+okiku
+Okiku, Himeji
+A woman's whisper, “…nine”, then a porcelain plate set down
+the-eldest-head
+The eldest head, Inn
+A girl's sob that ends in an old woman's breath
+oiwa
+Oiwa, Edo
+Hair dragged through a comb, a wet drip
+mariya
+Mariya, Nagasaki
+Two slow clacks of geta on stone, a lantern creak
+yuki-onna
+Yuki-onna, Dewa
+Snow creaking underfoot, then a long cold exhale
+tamamo
+Tamamo, Nasu
+A silk sleeve sliding, a soft fox-like laugh
+o-sen
+O-Sen, Kyoto
+One hammer blow on an iron nail
+the-woman
+Kuchisake-onna, the road
+A pair of scissors opening and closing once
+Recurring and important people (optional, 6):
+File
+Who
+Sound
+mori-kansai
+Mori Kansai
+Book pages riffled, a dry cough
+the-itako
+The itako, Osorezan
+A small bell and the rattle of prayer beads
+sayo
+Old Sayo, Dewa
+A different, older bell, a staff tapping
+gensho
+Genshō, Nasu
+A mallet tapped on stone
+iemon
+Iemon, Edo
+A sword drawn an inch from its scabbard
+tsuyu__deep
+Tsuyu at her worst
+Her own breath, doubled a beat late
+The engine looks signatures up by speaker, not by grudge stage, so tsuyu__deep needs a script hook (a small change in stage.js).
+Sound effects — sfx/<name>
+Two effects play today. The rest need a script hook: one { sfx: 'name' } line at the right moment in the city script, or a one-line call in ui.js for interface sounds. Keep effects under 3 s unless noted.
+Already wired (2): move these into sfx/ so they no longer depend on the candidates folder.
+File
+When
+Brief
+bell
+A candle is lit at the end of each case
+One temple bell strike, long decay (have a candidate)
+flute
+Opening and finale moments
+A short shakuhachi phrase (have a candidate)
+Interface (6): hook in ui.js.
+File
+When
+Brief
+choice
+Hovering or picking an option
+Soft brush stroke on paper
+page
+Opening the journal, turning a page
+Washi page turn
+fragment
+A memory fragment begins
+A reversed bell swelling into a bronze shimmer
+key
+A hidden key is earned (heard, never announced)
+A single rin bowl, very quiet
+peril
+Peril rises (never labelled)
+A low taiko thud, felt more than heard
+setback
+A case is failed
+A bronze mirror cracking
+Mechanics and rites (8): hook where each action happens.
+File
+When
+Brief
+kuji-in
+The nine hand seals (Kuji-in bind)
+Nine fast hand claps or cloth snaps, a spoken syllable each
+sutra
+Reciting a sutra
+Low murmured chant, 4–6 s
+salt
+Laying a line of salt
+Salt poured onto wooden boards
+ofuda
+Placing or burning a paper charm
+Paper slapped on wood; a variant with a flare and burn
+mirror
+The clan mirror used or swallowing a spirit
+A bronze hum rising to a suck of air
+incense
+Lighting incense
+Match strike, a thin hiss
+candle-out
+Every lantern goes out (Edo), seven candles out (Shattered)
+A breath, then many flames snuffed at once
+scar
+A Kuchisake-onna scar
+Scissors closing, a sharp breath (no gore)
+Story moments (18): one per beat that the text alone leaves silent.
+File
+City and moment
+Brief
+plate
+Himeji: Shume counts the plates
+Porcelain plate set on a stack
+well-splash
+Himeji: failure, dragged into the well
+Body into deep water, then muffled
+shriek
+Himeji: saying “ten” for Okiku
+A woman's shriek far down a well
+roof-steps
+Inn: something crosses the roof
+Soft thumps along thatch, too light for feet
+head-flight
+Inn: heads in the night
+Hair whipping through air, a wet flutter
+sunrise-scream
+Inn: Destroy, the heads at dawn
+Several distant screams cut off one by one
+lantern-swell
+Edo: Oiwa's face in the lantern
+Paper stretching and crackling
+comb
+Edo: offering the comb
+A wooden comb set down, hair rustling
+geta
+Nagasaki: Mariya approaches
+Geta on stone, slow, approaching
+fumie
+Nagasaki: failure
+A bare foot on a bronze plate, a gasp
+cough
+Nagasaki: Shinzō
+A wet consumptive cough
+blizzard-gust
+Dewa: the pass
+A violent gust that cuts out to silence
+hearth-dim
+Dewa: an oath slip warning
+A fire collapsing to embers, snow creaking under no one
+seance-bell
+Dewa: the dead speak
+The itako's bell and rattle, then a cold wind
+dice
+Nasu: sugoroku
+Two dice rattled in a cup and thrown on wood
+stone-crack
+Nasu: the stone splits
+Deep rock cracking, a rush of steam
+nail
+Kyoto: driving or pulling a nail
+Iron hammer on nail into green wood; a squeal for pulling
+doll-burn
+Kyoto: burning the straw dolls
+Straw catching fire, crackle
+Finale (4): itako-trance (an itako's voice dropping into another register), akane-water (bare steps on still water), rite-step (one bell per step of the rite, pitched up each time), mirror-shatter (the Shattered ending, 4–6 s).
+Sources and production notes
+Record every file you add in assets/game/CREDITS.csv and Asset Sources and Licences.md, as the existing assets are. Licence terms below are from general knowledge and were not re-checked for this doc; confirm each before shipping.
+Source
+Good for
+Licence to check
+Wikimedia Commons
+Traditional instrument recordings (where the current tracks came from)
+Per file: public domain, CC0, CC BY or CC BY-SA
+Freesound
+Ambience, foley, bells, wind, water, footsteps
+Per file: CC0 is easiest; CC BY needs credit
+Pixabay audio
+Quick effects and ambience
+Pixabay licence, free with no credit
+Sonniss GDC game audio bundles
+Large, high-quality effects libraries
+Royalty-free for games
+BBC Sound Effects archive
+Weather and nature
+Personal and educational use only: not for a commercial release
+AI generation (ElevenLabs sound effects, Stable Audio, Suno or Udio for music)
+Signatures, odd one-off sounds, theme variations
+Each service's terms on commercial use and ownership
+Your own recording
+Paper, salt, cloth, sandals, a comb, breath
+Yours
+Production tips:
+• Foley is cheap. Salt on a board, a paper charm slapped on wood, a comb through hair and a straw mat rustle can all be recorded with a phone in a quiet room.
+• Make the ending themes one piece. Record the hub theme once, then produce the nine ending variants from it (slowed, stripped, re-voiced), so the finale lands as a return.
+• Loops: cut at zero crossings and cross-fade the last 2 s into the first, then listen to the seam on repeat before exporting.
+• File size: export ogg at quality 4–5 (about 128 kbps). The current music files are 0.5–4 MB; aim for that range per minute of loop.
+Priority order
+Work top-down: the first two steps need no code and change how every scene feels.
+1.  Core ambience (14): replaces every synthesised loop. Start with well, dewa, nasu, hub and night, which play the longest.
+2.  Spirit signatures (8): the cheapest way to make each entity memorable.
+3.  City, title and road music, plus key (9): one theme per case, plus a shared confrontation track.
+4.  Scene ambience (20): start with the Kyoto grove nights, dewa__pass and inn__evening.
+5.  Wired effects and interface sounds (8): move bell and flute, then add the six interface sounds with their hooks.
+6.  Per-city key tracks, the rite and the ending themes (17).
+7.  Mechanics and story effects (30), and the finale effects (4): each needs a line in a script, so do them city by city alongside a playtest.
